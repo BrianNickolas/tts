@@ -1,0 +1,17 @@
+# 多人对话 TTS 工具 v12.5 - 依赖清单
+# 根据 app.py 中的 import 反推而来
+
+# Web UI 框架（代码用了 gr.Progress、gr.update、app.queue(default_concurrency_limit=...)，属于 4.x 语法）
+gradio>=4.0.0
+
+# 异步 HTTP 客户端（调用 Vertex AI REST API）
+aiohttp>=3.9.0
+
+# HuggingFace Dataset 云存储（上传/下载/删除项目文件）
+huggingface_hub>=0.20.0
+
+# Google 服务账号认证（Vertex AI 调用所需）
+google-auth>=2.20.0
+
+# google.auth.transport.requests 依赖（google-auth 不会自动装）
+requests>=2.31.0

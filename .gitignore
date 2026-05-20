@@ -1,0 +1,42 @@
+# ============== Python ==============
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# ============== 虚拟环境 ==============
+venv/
+.venv/
+env/
+
+# ============== 编辑器/IDE ==============
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ============== 操作系统 ==============
+.DS_Store
+Thumbs.db
+
+# ============== Claude Code 本地配置 ==============
+.claude/
+
+# ============== 密钥与敏感文件（重要！）==============
+.env
+.env.*
+*.pem
+*.key
+gcp_sa*.json
+gcp_service*.json
+service-account*.json
+credentials.json
+hf_token*
+
+# ============== 运行时生成的数据 ==============
+data/
+temp_download/
+output_backup.wav
